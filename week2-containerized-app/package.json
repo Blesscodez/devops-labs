@@ -1,0 +1,16 @@
+{
+  "name": "week2-containerized-app",
+  "version": "1.0.0",
+  "description": "My first Docker containerized Node.js web application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "docker",
+    "devops"
+  ],
+  "author": "",
+  "license": "ISC"
+}
