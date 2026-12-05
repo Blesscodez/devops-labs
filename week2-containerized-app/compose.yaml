@@ -7,3 +7,8 @@ services:
     environment:
       PORT: ${APP_PORT:-3000}
     restart: unless-stopped
+
+  nginx:
+    image: nginx:alpine
+    container_name: week2-nginx-service
+    restart: unless-stopped
