@@ -11,7 +11,7 @@ COPY package*.json ./
 COPY server.js ./
 
 # Expose the application port
-EXPOSE 3000
+EXPOSE 3001
 
 # Start the application
 CMD ["npm", "start"]
